@@ -63,7 +63,7 @@ body{font-family:'Noto Sans KR',sans-serif;background:var(--navy);color:var(--te
 .load-banner{margin:0 24px 8px;border:1px solid var(--border);border-radius:12px;padding:12px 14px;font-size:12px;color:var(--text2);display:none}
 .load-banner.ok{background:rgba(74,222,128,.08);border-color:rgba(74,222,128,.18)}
 .load-banner.warn{background:rgba(255,183,64,.08);border-color:rgba(255,183,64,.18)}
-.kpi-row{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin-bottom:18px}
+.kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:6px;margin-bottom:18px}
 .kpi{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:14px 14px 12px;position:relative;overflow:hidden}
 .kpi::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--teal)}
 .kpi.clickable{cursor:pointer;transition:transform .15s,border-color .15s,box-shadow .15s}
@@ -73,11 +73,11 @@ body{font-family:'Noto Sans KR',sans-serif;background:var(--navy);color:var(--te
 .filter-clear-btn{padding:6px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,.04);color:var(--text);font-size:11px;font-weight:800;cursor:pointer;font-family:'Noto Sans KR',sans-serif}
 .filter-clear-btn:hover{border-color:var(--teal);color:var(--teal)}
 
-.kpi-label{font-size:10px;color:var(--text3);margin-bottom:4px}
-.kpi-val{font-size:22px;font-weight:900;line-height:1;color:var(--text)}
-.kpi-sub{font-size:10px;color:var(--text2);margin-top:6px;line-height:1.45}
-.kpi-target{margin-top:8px;padding-top:8px;border-top:1px dashed rgba(255,255,255,.08);display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:10px;color:var(--text2)}
-.goal-pill{display:inline-flex;align-items:center;padding:3px 8px;border-radius:999px;font-size:10px;font-weight:800}
+.kpi-label{font-size:13px;font-weight:700;color:var(--text2);margin-bottom:6px}
+.kpi-val{font-size:28px;font-weight:900;line-height:1;color:var(--text)}
+.kpi-sub{font-size:12px;color:var(--text2);margin-top:8px;line-height:1.5}
+.kpi-target{margin-top:8px;padding-top:8px;border-top:1px dashed rgba(255,255,255,.08);display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:12px;color:var(--text2)}
+.goal-pill{display:inline-flex;align-items:center;padding:3px 8px;border-radius:999px;font-size:12px;font-weight:800}
 .goal-good{background:rgba(74,222,128,.12);color:var(--green)}
 .goal-warn{background:rgba(255,107,107,.12);color:var(--coral)}
 .goal-flat{background:rgba(255,255,255,.08);color:var(--text2)}
@@ -86,17 +86,17 @@ body{font-family:'Noto Sans KR',sans-serif;background:var(--navy);color:var(--te
 .grid-2{grid-template-columns:1fr 1fr}
 .grid-3{grid-template-columns:1fr 1fr 1fr}
 .card{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:16px;overflow:hidden}
-.card-title{font-size:12px;font-weight:700;color:var(--text2);margin-bottom:12px;display:flex;align-items:center;gap:6px}
+.card-title{font-size:15px;font-weight:800;color:var(--text);margin-bottom:12px;display:flex;align-items:center;gap:6px}
 .card-title .dot{width:6px;height:6px;border-radius:50%;background:var(--teal)}
 .chart-wrap{position:relative}
-.compare-note{display:flex;align-items:center;gap:8px;font-size:11px;color:var(--text2);margin-top:10px}
+.compare-note{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--text2);margin-top:10px}
 .legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.leg-item{display:flex;align-items:center;gap:4px;font-size:10px;color:var(--text2)}
+.leg-item{display:flex;align-items:center;gap:4px;font-size:12.5px;color:var(--text2)}
 .leg-dot{width:8px;height:8px;border-radius:2px;flex-shrink:0}
 .donut-wrap{position:relative;display:flex;align-items:center;justify-content:center;height:230px}
 .donut-center{position:absolute;text-align:center;pointer-events:none}
-.donut-center-val{font-size:22px;font-weight:900}
-.donut-center-lbl{font-size:10px;color:var(--text3)}
+.donut-center-val{font-size:26px;font-weight:900}
+.donut-center-lbl{font-size:12px;color:var(--text3)}
 
 /* ─────── 출신 중학교 탭 ─────── */
 .ms-layout{display:grid;grid-template-columns:260px 1fr;gap:14px}
@@ -116,7 +116,7 @@ body{font-family:'Noto Sans KR',sans-serif;background:var(--navy);color:var(--te
 .student-toolbar{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--border);font-size:11px;color:var(--text2);gap:12px;flex-wrap:wrap}
 .student-tag{display:inline-flex;align-items:center;padding:4px 9px;border-radius:999px;background:rgba(255,255,255,.06);font-size:10px}
 table.stu-tbl{width:100%;border-collapse:collapse}
-table.stu-tbl th,table.stu-tbl td{padding:10px 12px;border-bottom:1px solid var(--line);font-size:11px;text-align:left}
+table.stu-tbl th,table.stu-tbl td{padding:10px 12px;border-bottom:1px solid var(--line);font-size:13px;text-align:left}
 table.stu-tbl th{font-size:10px;letter-spacing:.3px;background:var(--navy2);color:var(--text2);position:sticky;top:0;z-index:1}
 table.stu-tbl tr:hover td{background:rgba(255,255,255,.03)}
 table.stu-tbl tr.row-active td{background:rgba(0,212,170,.08)}
@@ -141,7 +141,7 @@ table.stu-tbl tr.row-active td:first-child{box-shadow:inset 3px 0 0 var(--teal)}
 .stu-table-body{max-height:calc(100vh - 280px);overflow-y:auto}
 table.stu-main-tbl{width:100%;border-collapse:collapse}
 table.stu-main-tbl th{padding:9px 12px;background:var(--navy2);color:var(--text2);font-size:10px;font-weight:800;letter-spacing:.4px;text-align:left;position:sticky;top:0;z-index:2;border-bottom:1px solid var(--border)}
-table.stu-main-tbl td{padding:9px 12px;border-bottom:1px solid var(--line);font-size:12px;color:var(--text);vertical-align:middle}
+table.stu-main-tbl td{padding:10px 12px;border-bottom:1px solid var(--line);font-size:13.5px;color:var(--text);vertical-align:middle}
 table.stu-main-tbl tr{cursor:pointer;transition:background .12s}
 table.stu-main-tbl tr:hover td{background:var(--panel2)}
 table.stu-main-tbl tr.row-active td{background:rgba(0,212,170,.08);border-left:2px solid var(--teal)}
@@ -215,8 +215,8 @@ table.stu-main-tbl tr.row-active td{background:rgba(0,212,170,.08);border-left:2
 .metrics-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:14px;margin-bottom:14px}
 .metrics-table-wrap{overflow:auto}
 .metrics-table{width:100%;border-collapse:collapse}
-.metrics-table th,.metrics-table td{padding:11px 12px;border-bottom:1px solid var(--line);font-size:11px;text-align:left;vertical-align:top}
-.metrics-table th{background:var(--navy2);color:var(--text2);font-size:10px;letter-spacing:.3px}
+.metrics-table th,.metrics-table td{padding:11px 12px;border-bottom:1px solid var(--line);font-size:13px;text-align:left;vertical-align:top}
+.metrics-table th{background:var(--navy2);color:var(--text2);font-size:12px;letter-spacing:.3px}
 .metrics-table tr:hover td{background:rgba(255,255,255,.03)}
 .metrics-chip{display:inline-flex;align-items:center;padding:3px 8px;border-radius:999px;font-size:10px;font-weight:800}
 .metrics-chip.req{background:rgba(77,166,255,.12);color:var(--blue)}
@@ -296,6 +296,81 @@ table.user-tbl tr:hover td{background:var(--panel2)}
   .content{padding:16px}
   .topbar,.year-nav,.tabs{padding-left:16px;padding-right:16px}
   .load-banner{margin-left:16px;margin-right:16px}
+}
+
+.print-break{display:none}
+@page{size:A4 landscape;margin:6mm}
+@media print{
+  html,body{background:var(--navy)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{min-height:0}
+  .stu-table-body,.student-detail{max-height:none!important;overflow:visible!important}
+  .no-print,.tabs,.topbar-right,.load-banner,#login-overlay,.save-toast,.file-status,.yr-btn:not(.active){display:none!important}
+  .year-nav{padding:6px 12px}
+  .topbar{height:44px}
+  .content{padding:0!important}
+  .kpi-row{grid-template-columns:repeat(5,1fr)!important}
+  .grid-overview-top{grid-template-columns:.85fr .85fr 1fr .8fr .8fr!important}
+  .grid-2{grid-template-columns:1fr 1fr!important}
+  .grid-3{grid-template-columns:1fr 1fr 1fr!important}
+  .print-break{display:block!important;break-before:page;height:0}
+  .card,.kpi,.grid-row>div{break-inside:avoid}
+  .grid-2 .card:first-child .chart-wrap{height:520px!important;flex:none!important}
+  .kpi.clickable:hover{transform:none}
+  .topbar{height:38px}
+  .year-nav{padding:4px 12px}
+  .kpi-row{gap:5px;margin-bottom:8px}
+  .kpi{padding:8px 10px}
+  .kpi-val{font-size:20px}
+  .kpi-label{font-size:11px;margin-bottom:3px}
+  .kpi-sub{font-size:10.5px;margin-top:4px;line-height:1.35}
+  .kpi-target{margin-top:4px;padding-top:4px;font-size:10.5px}
+  .goal-pill{font-size:10px}
+  .grid-row{margin-bottom:8px}
+  .grid-overview-top .card{padding:10px 12px}
+  .grid-overview-top .card-title{font-size:13px;margin-bottom:6px}
+  .grid-overview-top .chart-wrap{height:150px!important}
+  .grid-overview-top .compare-note{display:none!important}
+  .grid-overview-top .chart-wrap{height:175px!important}
+  .grid-2 .card{padding:12px}
+  .grid-2 .card:first-child .chart-wrap{height:560px!important}
+  .donut3{gap:6px!important}
+  .donut3 .donut-wrap{height:120px!important}
+  .donut3 .leg-item{font-size:10.5px!important}
+  .donut3 .donut-center-val{font-size:20px!important}
+  .grid-row>*,.grid-overview-top>*,.kpi-row>*,.donut3>*{min-width:0!important}
+  .card canvas{max-width:100%}
+  .donut3 .legend{flex-direction:column;align-items:center;gap:2px}
+  .grid-2 .card:first-child{min-width:0}
+}
+
+@media print{
+  .print-break{display:none!important}
+  .year-nav{padding:3px 12px}
+  .topbar{height:36px}
+  .kpi-row{margin-bottom:6px;gap:4px}
+  .kpi{padding:6px 9px}
+  .kpi-val{font-size:18px}
+  .kpi-label{font-size:10.5px;margin-bottom:2px}
+  .kpi-sub{font-size:9.5px;margin-top:3px;line-height:1.3}
+  .kpi-target{font-size:9.5px;margin-top:3px;padding-top:3px}
+  .goal-pill{font-size:9px;padding:2px 6px}
+  .grid-row{margin-bottom:6px;gap:6px}
+  .grid-overview-top{gap:6px!important;margin-bottom:0}
+  .grid-overview-top .card{padding:8px 10px}
+  .grid-overview-top .card-title{font-size:11.5px;margin-bottom:4px}
+  .grid-overview-top .chart-wrap{height:132px!important}
+  .grid-overview-top .compare-note,.grid-2 .compare-note{display:none!important}
+  .grid-2{gap:6px;margin-bottom:0}
+  .grid-2 .card{padding:8px 10px}
+  .grid-2 .card-title{font-size:12px;margin-bottom:4px}
+  .grid-2 .card:first-child .chart-wrap{height:236px!important}
+  .donut3 .donut-wrap{height:112px!important}
+  .donut3 .leg-item{font-size:9.5px!important}
+  .donut3 .legend{gap:1px;margin-top:3px}
+  .kpi-sub{display:none!important}
+  .grid-overview-top .chart-wrap{height:118px!important}
+  .grid-2 .card:first-child .chart-wrap{height:300px!important}
+  .card{break-inside:avoid}
 }
 </style>
 </head>
@@ -717,8 +792,8 @@ let rawWorkbook=null;
 let workbookFileHandle=null;
 let canDirectWrite=false;
 
-const chartTextColor='#9eb0c4';
-const chartGrid='rgba(255,255,255,.06)';
+const chartTextColor='#d3dde8';
+const chartGrid='rgba(255,255,255,.13)';
 function addAxisPadding(arr,pad=2,multi=1.18){const nums=(arr||[]).map(v=>Number(v)||0);const mx=Math.max(0,...nums);return mx>0?Math.ceil(mx*multi+pad):pad;}
 
 const valueLabelPlugin={
@@ -733,7 +808,7 @@ const valueLabelPlugin={
     const suffix=opts&&opts.suffix?opts.suffix:'명';
     const formatter=opts&&opts.formatter?opts.formatter:(v=>`${v}${suffix}`);
     ctx.save();
-    ctx.font='700 11px "Noto Sans KR", sans-serif';
+    ctx.font='800 13px "Noto Sans KR", sans-serif';
     ctx.fillStyle=opts&&opts.color?opts.color:'#e8edf2';
     ctx.textBaseline='middle';
     chart.data.datasets.forEach((dataset,di)=>{
@@ -776,6 +851,10 @@ const valueLabelPlugin={
   }
 };
 Chart.register(valueLabelPlugin);
+Chart.defaults.font.family='"Noto Sans KR", sans-serif';
+Chart.defaults.font.size=13;
+Chart.defaults.font.weight='600';
+Chart.defaults.color=chartTextColor;
 
 function destroyChart(id){if(charts[id]){charts[id].destroy();delete charts[id];}}
 function escapeHtml(v){return String(v??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');}
@@ -913,8 +992,36 @@ function parseDropoutYear(v){
   }
   return null;
 }
+/* ── 헤더 보정 ──
+   학생통합DB의 K열은 중도탈락·전학 일자 열인데 헤더가 '졸업여부'로 적혀 있고,
+   그 뒤 열 헤더가 한 칸씩 밀려 있습니다. 위치 기준 표준 열 이름과 행 단위 보정을 제공합니다. */
+const CANON_HEADERS=['학생ID','이름','성별','생년월일','전화번호','입학년도','출신중학교','중학교내신','입학학과','상태','중도탈락일자','졸업여부','졸업년도','진로유형','지역','대학/회사명','학과/직무','졸업1년사후관리','졸업2년사후관리','사후관리대상','비고','재학생순번','졸업생순번','사후순번'];
+function realignShifted(r){
+  // 정상 행은 '졸업년도'가 숫자, 밀린 행은 졸업여부(예/아니오)가 들어 있음
+  const g=String(r['졸업년도']??'').trim();
+  if(!['예','아니오','아니요'].includes(g)) return r;
+  return {...r,
+    중도탈락일자:r['졸업여부']??'',
+    졸업여부:g,
+    졸업년도:r['진로유형']??'',
+    진로유형:r['지역']??'',
+    지역:r['대학/회사명']??'',
+    '대학/회사명':r['학과/직무']??'',
+    '학과/직무':r['졸업1년사후관리']??'',
+    졸업1년사후관리:''};
+}
+function normYesNo(v){const s=String(v??'').trim();return s==='아니요'?'아니오':s;}
+function eventDateKey(s){
+  // 2026.09.29 / 2026.8.3. / 2026-08-03 형식을 YYYYMMDD 숫자로 변환, 없으면 맨 뒤
+  const m=String(s||'').match(/(\d+)\D+(\d+)\D+(\d+)/);
+  if(!m) return Number.MAX_SAFE_INTEGER;
+  return Number(m[1])*10000+Number(m[2])*100+Number(m[3]);
+}
+function stLabel(s){return s==='전학'?'전출':s==='전입학'?'전입':(s||'-');}
+function hasEventStatus(r){return ['중도탈락','전학','전입학'].includes(r.상태);}
 function normalizeRow(raw, rowIndex=-1){
-  const row={};Object.keys(raw||{}).forEach(k=>row[String(k).trim()]=raw[k]);
+  raw=realignShifted(raw||{});
+  const row={};Object.keys(raw).forEach(k=>row[String(k).trim()]=raw[k]);
   return {
     학생ID:row['학생ID']||'',
     이름:String(row['이름']||'').trim(),
@@ -931,7 +1038,7 @@ function normalizeRow(raw, rowIndex=-1){
     // 이탈(중도탈락·전학) 일자 — K열을 공통으로 사용. 전학 전용 일자 열이 있으면 우선.
     이탈일자:String(row['중도탈락일자']||row['중도탈락 일자']||row['중도탈락일']||row['전학일자']||row['전학 일자']||'').trim(),
     이탈년도:parseDropoutYear(row['중도탈락일자']||row['중도탈락 일자']||row['중도탈락일']||row['전학일자']||row['전학 일자']||''),
-    졸업여부:String(row['졸업여부']||'').trim(),
+    졸업여부:normYesNo(row['졸업여부']),
     졸업년도:toInt(row['졸업년도']),
     진로유형:String(row['진로유형']||'').trim(),
     지역:String(row['지역']||'').trim(),
@@ -1122,15 +1229,19 @@ function getSummary(year){
     gradeCounts[g]=enrollKept.filter(r=>r.입학년도===cohortYears[i]).length;
   });
   // 올해 이탈자(중도탈락+전학) — 총원에 포함되며 별도 집계
-  const leftThisYear=enrollKept.filter(r=>ENROLL_STATUSES_LEAVE.includes(r.상태));
+  // 올해 이탈 = 이탈 일자의 연도가 Y인 학생만 (이전 해 이탈이 Y 집계에 섞이지 않도록)
+  const leftThisYear=enrollKept.filter(r=>ENROLL_STATUSES_LEAVE.includes(r.상태)&&((r.이탈년도!==null&&r.이탈년도!==undefined)?r.이탈년도:r.입학년도)===year);
   const dropoutThisYear=leftThisYear.filter(r=>r.상태==='중도탈락');
-  const transferThisYear=leftThisYear.filter(r=>r.상태==='전학');
+  const transferThisYear=leftThisYear.filter(r=>r.상태==='전학'); // 전출(타학교로 전학)
+  const transferInThisYear=enrollAll.filter(r=>r.상태==='전입학'&&((r.이탈년도!==null&&r.이탈년도!==undefined)?r.이탈년도:r.입학년도)===year); // 전입학(우리 학교로 전학)
   // 현재 재학생(이탈자 제외)
-  const activeRows=enrollKept.filter(r=>!ENROLL_STATUSES_LEAVE.includes(r.상태));
+  // 재학생: Y 이후에 이탈한 학생은 Y에 재학 중이었으므로 포함, Y 이전·Y 이탈자는 제외
+  const activeRows=enrollKept.filter(r=>!(ENROLL_STATUSES_LEAVE.includes(r.상태)&&((r.이탈년도!==null&&r.이탈년도!==undefined)?r.이탈년도:r.입학년도)<=year));
   const enrollTotal=enrollKept.length;          // 1·2·3학년 전체 총원(올해 이탈자 포함)
   const enrollActive=activeRows.length;         // 순수 재학생
   const enrollDropout=dropoutThisYear.length;   // 올해 중도탈락
-  const enrollTransfer=transferThisYear.length; // 올해 전학
+  const enrollTransfer=transferThisYear.length; // 올해 전출
+  const enrollTransferIn=transferInThisYear.length; // 올해 전입
   const enrollMale=enrollKept.filter(r=>r.성별==='남').length;
   const enrollFemale=enrollKept.filter(r=>r.성별==='여').length;
 
@@ -1176,7 +1287,7 @@ function getSummary(year){
   const deptCollegeRate=deptLabels.map(k=>deptMap[k].graduated?+(deptMap[k].college/deptMap[k].graduated*100).toFixed(1):null);
   const deptUndecidedRate=deptLabels.map(k=>deptMap[k].graduated?+(deptMap[k].undecided/deptMap[k].graduated*100).toFixed(1):null);
   const summary={year,rows,total,m,f,dropout,dropoutRows,graduated,employed,localEmploy,outerEmploy,college,college4,college2,localCollege,outerCollege,undecided,localStay,recruitRate,dropoutRate,undecidedRate,localStayRate,employRate:graduated?employed/graduated*100:0,localEmployRate:employed?localEmploy/employed*100:0,collegeRate:graduated?college/graduated*100:0,localCollegeRate:college?localCollege/college*100:0,ms,deptLabels,deptMale,deptFemale,deptEmployRate,deptCollegeRate,deptUndecidedRate,deptMap,
-    cohortYears,enrollTotal,enrollActive,enrollDropout,enrollTransfer,enrollMale,enrollFemale,gradeCounts,activeRows,dropoutThisYear,transferThisYear,leftThisYear};
+    cohortYears,enrollTotal,enrollActive,enrollDropout,enrollTransfer,enrollMale,enrollFemale,gradeCounts,activeRows,dropoutThisYear,transferThisYear,transferInThisYear,enrollTransferIn,leftThisYear};
   summaryCache[year]=summary;
   return summary;
 }
@@ -1320,6 +1431,16 @@ function renderOverview(){
         <div class="kpi-sub">중도탈락률 ${pct(d.dropoutRate)} · 총원 ${fmtNum(d.enrollTotal)}명 기준<br>클릭 시 명단</div>
         ${kpiTargetHtml(d.dropoutRate,dropoutTarget,false)}
       </div>
+      <div class="kpi clickable" data-preset="transfer-out">
+        <div class="kpi-label">전출 (타학교로 전학)</div>
+        <div class="kpi-val">${fmtNum(d.enrollTransfer)}명</div>
+        <div class="kpi-sub">${CY}년 전출 · 클릭 시 명단</div>
+      </div>
+      <div class="kpi clickable" data-preset="transfer-in">
+        <div class="kpi-label">전입 (본교로 전학)</div>
+        <div class="kpi-val">${fmtNum(d.enrollTransferIn)}명</div>
+        <div class="kpi-sub">${CY}년 전입 · 클릭 시 명단</div>
+      </div>
       <div class="kpi clickable" data-preset="local-stay">
         <div class="kpi-label">지역 정주율</div>
         <div class="kpi-val">${d.graduated?pct(d.localStayRate):'-'}</div>
@@ -1359,11 +1480,12 @@ function renderOverview(){
       <div class="card">
         <div class="card-title"><span class="dot"></span>학생 현황 (1·2·3학년)</div>
         <div class="chart-wrap" style="height:220px"><canvas id="c-enrollment"></canvas></div>
-        <div class="compare-note">학년별 재학생과 올해 중도탈락·전학 인원을 비교합니다. (중도탈락 막대 클릭 시 명단)</div>
+        <div class="compare-note">학년별 재학생과 올해 중도탈락·전출·전입 인원을 비교합니다. (막대 클릭 시 명단)</div>
       </div>
       ${overviewMetricCard('거버넌스 참여자 및 핵심관계자 만족도','c-governance',governanceActual,governanceTarget,'두번째 시트에 입력한 실제값과 목표치를 반원형으로 비교합니다.','#ffb740')}
       ${overviewMetricCard('직업기초능력평가 비율','c-vocational',vocationalActual,vocationalTarget,'실제값과 목표치를 반원형으로 비교합니다.','#4da6ff')}
     </div>
+    <div class="print-break"></div>
     <div class="grid-row grid-2" style="align-items:stretch">
       <div class="card" style="display:flex;flex-direction:column">
         <div class="card-title"><span class="dot"></span>${CY}학년도 학과별 남녀 비율</div>
@@ -1372,7 +1494,7 @@ function renderOverview(){
       </div>
       <div class="card" style="display:flex;flex-direction:column;justify-content:center">
         <div class="card-title"><span class="dot"></span>남녀 비율 · 진로 현황 · 지역 정주율</div>
-        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;align-items:start">
+        <div class="donut3" style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;align-items:start">
           <!-- 남녀 비율 -->
           <div>
             <div style="font-size:11px;font-weight:700;color:var(--text2);margin-bottom:6px;display:flex;align-items:center;gap:5px"><span style="width:5px;height:5px;border-radius:50%;background:var(--teal);display:inline-block"></span>남녀 비율</div>
@@ -1443,15 +1565,15 @@ function renderOverview(){
   const g1=d.activeRows.filter(r=>r.입학년도===d.cohortYears[0]).length;
   const g2=d.activeRows.filter(r=>r.입학년도===d.cohortYears[1]).length;
   const g3=d.activeRows.filter(r=>r.입학년도===d.cohortYears[2]).length;
-  const enrollChartData=[g1,g2,g3,d.enrollDropout,d.enrollTransfer];
-  const dropoutBarIdx=3, transferBarIdx=4;
+  const enrollChartData=[g1,g2,g3,d.enrollDropout,d.enrollTransfer,d.enrollTransferIn];
+  const dropoutBarIdx=3, transferBarIdx=4, transferInBarIdx=5;
   charts['c-enrollment']=new Chart(document.getElementById('c-enrollment'),{
     type:'bar',
     data:{
-      labels:['1학년','2학년','3학년','중도탈락','전학'],
+      labels:['1학년','2학년','3학년','중도탈락','전출','전입'],
       datasets:[{
         data:enrollChartData,
-        backgroundColor:['rgba(0,212,170,.82)','rgba(0,168,126,.82)','rgba(77,166,255,.82)','rgba(255,107,107,.82)','rgba(255,183,64,.82)'],
+        backgroundColor:['rgba(0,212,170,.82)','rgba(0,168,126,.82)','rgba(77,166,255,.82)','rgba(255,107,107,.82)','rgba(255,183,64,.82)','rgba(167,139,250,.82)'],
         borderRadius:8,
         maxBarThickness:46
       }]
@@ -1466,17 +1588,16 @@ function renderOverview(){
             openStudentSearchWithPreset({year:CY,label:`${CY}학년도 ${gradeName} 재학생`,enrolledYear:CY,gradeIdx:idx});
           }else if(idx===dropoutBarIdx){ // 중도탈락 막대
             openStudentSearchWithPreset({year:CY,label:`${CY}년 중도탈락자`,leaveYear:CY,leaveStatus:'중도탈락'});
-          }else if(idx===transferBarIdx){ // 전학 막대 (0명이면 무시)
-            if(d.enrollTransfer>0){
-              openStudentSearchWithPreset({year:CY,label:`${CY}년 전학생`,leaveYear:CY,leaveStatus:'전학'});
-            }
+          }else if(idx===transferBarIdx){ // 전출 막대
+            openStudentSearchWithPreset({year:CY,label:`${CY}년 전출자`,leaveYear:CY,leaveStatus:'전학'});
+          }else if(idx===transferInBarIdx){ // 전입 막대
+            openStudentSearchWithPreset({year:CY,label:`${CY}년 전입자`,leaveYear:CY,leaveStatus:'전입학'});
           }
         }
       },
       onHover:(evt,elements)=>{
         const i=elements&&elements.length?elements[0].index:-1;
-        let clickable=(i===0||i===1||i===2||i===dropoutBarIdx);
-        if(i===transferBarIdx && d.enrollTransfer>0) clickable=true;
+        const clickable=[0,1,2,dropoutBarIdx,transferBarIdx,transferInBarIdx].includes(i);
         evt.native.target.style.cursor=clickable?'pointer':'default';
       },
       layout:{padding:{top:24}},
@@ -1484,8 +1605,7 @@ function renderOverview(){
         legend:{display:false},
         tooltip:{callbacks:{label:c=>{
           const i=c.dataIndex;
-          if(i===transferBarIdx && c.raw===0) return ` 0명`;
-          if(i===transferBarIdx||i===dropoutBarIdx||i===0||i===1||i===2) return ` ${c.raw}명 (클릭 시 명단)`;
+          if([0,1,2,dropoutBarIdx,transferBarIdx,transferInBarIdx].includes(i)) return ` ${c.raw}명 (클릭 시 명단)`;
           return ` ${c.raw}명`;
         }}},
         valueLabelPlugin:{suffix:'명',color:'#e8edf2'}
@@ -1574,6 +1694,10 @@ function renderOverview(){
         openStudentSearchWithPreset({year:CY,label:`${CY}학년도 졸업자`,year:CY,status:'졸업'});
       }else if(key==='dropout'){
         openStudentSearchWithPreset({year:CY,label:`${CY}년 중도탈락자`,leaveYear:CY,leaveStatus:'중도탈락'});
+      }else if(key==='transfer-out'){
+        openStudentSearchWithPreset({year:CY,label:`${CY}년 전출자`,leaveYear:CY,leaveStatus:'전학'});
+      }else if(key==='transfer-in'){
+        openStudentSearchWithPreset({year:CY,label:`${CY}년 전입자`,leaveYear:CY,leaveStatus:'전입학'});
       }else if(key==='enrolled'){
         openStudentSearchWithPreset({year:CY,label:`${CY}학년도 재학생 (1·2·3학년)`,enrolledYear:CY});
       }else if(key==='college'){
@@ -1972,7 +2096,7 @@ function stuDetailPanelHtml(r, activeTab){
         <div class="detail-item"><div class="di-label">입학년도</div><div class="di-val">${r.입학년도||'-'}</div></div>
         <div class="detail-item"><div class="di-label">입학학과</div><div class="di-val">${escapeHtml(r.입학학과||'-')}</div></div>
         <div class="detail-item"><div class="di-label">현재 상태</div><div class="di-val">${escapeHtml(r.상태||'-')}</div></div>
-        ${(r.상태==='중도탈락'||r.상태==='전학')?`<div class="detail-item"><div class="di-label">${r.상태==='전학'?'전학':'중도탈락'} 일자</div><div class="di-val">${escapeHtml(r.이탈일자||r.중도탈락일자||'-')}${r.이탈년도?` (${r.이탈년도}년)`:''}</div></div>`:''}
+        ${hasEventStatus(r)?`<div class="detail-item full"><div class="di-label">${stLabel(r.상태)} 일자</div><div class="di-val">${r.이탈일자?escapeHtml(r.이탈일자):'<span style="color:var(--amber)">날짜 미입력</span>'}</div></div>`:''}
         <div class="detail-item"><div class="di-label">졸업여부</div><div class="di-val">${escapeHtml(r.졸업여부||'-')}</div></div>
         <div class="detail-item"><div class="di-label">졸업년도</div><div class="di-val">${r.졸업년도||'-'}</div></div>
         <div class="detail-item"><div class="di-label">학생구분</div><div class="di-val">${escapeHtml(r.학생구분||'-')}</div></div>
@@ -2021,11 +2145,13 @@ function applyStudentPresetFilter(rows){
   return rows.filter(r=>{
     // ★ 이탈(중도탈락·전학) 연도 기준 필터 — 그 해에 이탈한 학생
     if(studentPresetFilter.leaveYear){
+      const LY=studentPresetFilter.leaveYear;
       const st=studentPresetFilter.leaveStatus;
       if(st){ if(r.상태!==st) return false; }
-      else if(!['중도탈락','전학'].includes(r.상태)) return false;
+      else if(!['중도탈락','전학','전입학'].includes(r.상태)) return false;
+      if(![LY,LY-1,LY-2].includes(r.입학년도)) return false; // 집계와 동일한 1·2·3학년 코호트 기준
       const ly=(r.이탈년도!==null&&r.이탈년도!==undefined)?r.이탈년도:r.입학년도;
-      return ly===studentPresetFilter.leaveYear;
+      return ly===LY;
     }
     // ★ 신입생(입학생) 필터 — 입학년도 = Y인 전체
     if(studentPresetFilter.freshmanYear){
@@ -2115,11 +2241,25 @@ function renderStudentSearch(){
     if(mQ&&!r.출신중학교.includes(mQ)) return false;
     if(dQ&&r.입학학과!==dQ) return false;
     if(sQ&&r.상태!==sQ) return false;
-    if(searchQ.grade!=='전체'&&String(r.입학년도)!==searchQ.grade) return false;
+    // 학년도 필터: 중도탈락·전출·전입은 이탈/전입 일자의 연도 기준, 나머지는 입학년도 기준
+    if(searchQ.grade!=='전체'){
+      if(hasEventStatus(r)){
+        const ey=(r.이탈년도!==null&&r.이탈년도!==undefined)?r.이탈년도:r.입학년도;
+        if(String(ey)!==searchQ.grade) return false;
+      } else if(String(r.입학년도)!==searchQ.grade) return false;
+    }
     return true;
   });
 
   results=applyStudentPresetFilter(results);
+  // 중도탈락·전출·전입 명단은 일자순(날짜 없는 학생은 맨 뒤), 같은 날짜는 이름순
+  if(studentPresetFilter && studentPresetFilter.leaveYear){
+    results=results.slice().sort((a,b)=>{
+      const ka=eventDateKey(a.이탈일자), kb=eventDateKey(b.이탈일자);
+      if(ka!==kb) return ka-kb;
+      return String(a.이름).localeCompare(String(b.이름),'ko');
+    });
+  }
   const selR=selStudentIdx!==null?results[selStudentIdx]||null:null;
   const el=document.getElementById('tab-student-search');
   el.innerHTML=`
@@ -2132,7 +2272,7 @@ function renderStudentSearch(){
       </select>
       <select class="stu-filter-select" id="sq-status">
         <option value="">전체 상태</option>
-        ${allStatuses.map(s=>`<option value="${escapeHtml(s)}" ${searchQ.status===s?'selected':''}>${escapeHtml(s)}</option>`).join('')}
+        ${allStatuses.map(s=>`<option value="${escapeHtml(s)}" ${searchQ.status===s?'selected':''}>${escapeHtml(stLabel(s))}</option>`).join('')}
       </select>
     </div>
     <div class="stu-yr-tabs">
@@ -2141,16 +2281,16 @@ function renderStudentSearch(){
     <div class="stu-main-layout">
       <div class="stu-table-card">
         <div class="stu-table-hdr">
-          <span>${searchQ.grade==='전체'?'전체 학년도 학생 조회':searchQ.grade+'학년도 학생 조회'}</span>
+          <span>${studentPresetFilter&&studentPresetFilter.leaveYear?'일자순 명단':(searchQ.grade==='전체'?'전체 학년도 학생 조회':searchQ.grade+'학년도 학생 조회')}</span>
           <span style="color:var(--text3);font-weight:500">검색 결과 ${results.length}명 / 전체 ${DB.length}명</span>
         </div>
         <div class="stu-table-body">
           <table class="stu-main-tbl">
             <thead><tr>
-              <th>이름</th><th>학생ID</th><th>학과</th><th>상태</th><th>진로유형</th><th>지역</th><th>사후관리대상</th><th>위험도</th>
+              <th>이름</th><th>학생ID</th><th>학과</th><th>상태</th><th>중도탈락·전출·전입 일자</th><th>진로유형</th><th>지역</th><th>사후관리대상</th><th>위험도</th>
             </tr></thead>
             <tbody>
-              ${results.length===0?`<tr><td colspan="8" style="text-align:center;color:var(--text3);padding:30px">검색 조건에 맞는 학생이 없습니다.</td></tr>`:
+              ${results.length===0?`<tr><td colspan="9" style="text-align:center;color:var(--text3);padding:30px">검색 조건에 맞는 학생이 없습니다.</td></tr>`:
                 results.map((r,i)=>{
                   const chipCls=r.진로유형==='취업'?'chip-employ':['전문대','4년제'].includes(r.진로유형)?'chip-college':r.진로유형==='미결정'?'chip-undecided':'';
                   const riskColor=r.사후관리대상==='확인필요'?'var(--amber)':'var(--text3)';
@@ -2158,7 +2298,8 @@ function renderStudentSearch(){
                     <td class="stu-name-cell">${escapeHtml(r.이름)}</td>
                     <td class="stu-id-cell">${escapeHtml(String(r.학생ID||'-'))}</td>
                     <td>${escapeHtml(r.입학학과||'-')}</td>
-                    <td>${escapeHtml(r.상태||'-')}</td>
+                    <td>${escapeHtml(stLabel(r.상태))}</td>
+                    <td>${hasEventStatus(r)?(r.이탈일자?`<b style="color:var(--teal)">${escapeHtml(r.이탈일자)}</b>`:'<span style="color:var(--amber)">날짜 미입력</span>'):'-'}</td>
                     <td>${r.진로유형?`<span class="status-chip ${chipCls}">${escapeHtml(r.진로유형)}</span>`:'-'}</td>
                     <td>${escapeHtml(r.지역||'-')}</td>
                     <td>${escapeHtml(r.사후관리대상||'-')}</td>
@@ -2453,9 +2594,13 @@ async function loadWorkbookFromArrayBuffer(buffer,name=''){
     setLoadBanner('<strong>학생통합DB</strong> 시트를 찾지 못했습니다. 엑셀 구조를 확인해주세요.','warn',true);
     return;
   }
-  const rawRows=XLSX.utils.sheet_to_json(dbSheet,{defval:''});
   const rawAoa=XLSX.utils.sheet_to_json(dbSheet,{header:1,defval:''});
-  originalHeaders=(rawAoa[0]||[]).map(v=>String(v||'').trim());
+  let hdr=(rawAoa[0]||[]).map(v=>String(v||'').trim());
+  if(hdr[10]==='졸업여부'){ // 헤더가 밀린 파일: 위치 기준 표준 열 이름 사용 (저장 시에도 바르게 기록됨)
+    hdr=hdr.map((h,i)=>i<CANON_HEADERS.length?CANON_HEADERS[i]:(h||`여분${i}`));
+  }
+  originalHeaders=hdr;
+  const rawRows=rawAoa.slice(1).filter(a=>a.some(v=>v!=='')).map(a=>{const o={};hdr.forEach((h,i)=>{if(h) o[h]=a[i]??'';});return o;});
   originalSheetRows=rawRows.map(r=>({...r}));
 
   // ★ 한 번에 파싱
@@ -2519,7 +2664,7 @@ function exportPDF(){
 }
 </script>
 
-<button onclick="exportPDF()" style="
+<button class="no-print" onclick="exportPDF()" style="
 position:fixed;bottom:20px;right:20px;
 background:#00d4aa;color:#000;
 padding:10px 16px;border:none;border-radius:8px;
